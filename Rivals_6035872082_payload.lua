@@ -1,0 +1,7 @@
+-- Do not save this file
+-- Always use the loadstring 
+  _bsdata0={3946258928,"A-._.LEA3-02ABER3CEBR3D43__EA.41AB02C5CCB44LBALDDLLLD0-BL14.4ECE-45AR4-B4B1R2RC50B4-53__4CBC4L04LDB1243B4DRAC1E.4_12D53E10ED.1-R4-12D-4-0.__",38835344,"\178\77\37\91\27\114\32\24\159\232\99\244\201\199\168\151\107\0\71\67\190\154\205\19\64\157\115\99\170",20661350,1369175384,1783928172,2851531,2645682,11600508,"59dfb0e464cfdf0a3092dc0a28aa122e6c90b7370e573adaa4e758daac036dcb267a80d319bb57a48f26dd91e27ed95b57c8b1bdc5d081af4a7bb2bec95ac5ff91fda4cb24ad54e5b5e72026d4dc569cf7bb3d11eef8c0f15b8eb678f49b1bf6b40059083226ab9616c739a8346f7b66fe17ded0b41a724f6e5b1cb1179ac7bd0e0e2e918b3d97f180a2551573db06c40a53f9f889154acfc7acb268856b1851e359f95ae925547995424153fbf6df02cdd097d5a0f4fb52bc9b1495e824765e3cb38212d811677ed195f3b2","\220\159\221\176\13\80\86\178\29\245\90\164\167\95\51\53\21\48\93\183\105\227\13\163"};
+local f,b,a="static_content_130525","74c74f95fd0-marbeg";pcall(function()a=readfile(f.."/init-"..b..".lua")end) if a and #a>2000 then a=loadstring(a) else a=nil; end;
+if a then return a() else pcall(makefolder,f) a=game:HttpGet("https://cdn.luarmor.net/v4_init_marbeg.lua"..(_ca920af6193 or "")) writefile(f.."/init-"..b..".lua", a); 
+pcall(function() for i,v in pairs(listfiles('./'..f)) do local m=v:match('(init[%w%-]*).lua$') if m and m~=('init-'..b) then pcall(delfile, f..'/'..m..'.lua') end end; end); return loadstring(a)() end
+  
